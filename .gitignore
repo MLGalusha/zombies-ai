@@ -17,6 +17,10 @@
 /.next/
 /out/
 
+# serwist-generated service worker (rebuilt on every `next build`)
+/public/sw.js
+/public/swe-worker-*.js
+
 # production
 /build
 

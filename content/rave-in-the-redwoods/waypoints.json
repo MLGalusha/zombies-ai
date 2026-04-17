@@ -1,0 +1,92 @@
+[
+  {
+    "id": "spawn",
+    "map_id": "rave-in-the-redwoods",
+    "x": 845,
+    "y": 540,
+    "label": "Spawn",
+    "kind": "spawn",
+    "task_ids": []
+  },
+  {
+    "id": "power-switch",
+    "map_id": "rave-in-the-redwoods",
+    "x": 410,
+    "y": 705,
+    "label": "Power Switch",
+    "kind": "power",
+    "task_ids": ["power"]
+  },
+  {
+    "id": "pack-a-punch",
+    "map_id": "rave-in-the-redwoods",
+    "x": 1390,
+    "y": 310,
+    "label": "Pack-a-Punch",
+    "kind": "pap",
+    "task_ids": ["pack-a-punch"]
+  },
+  {
+    "id": "double-pap",
+    "map_id": "rave-in-the-redwoods",
+    "x": 1345,
+    "y": 355,
+    "label": "Double Pack-a-Punch computer",
+    "kind": "pap",
+    "task_ids": ["double-pack-a-punch"]
+  },
+  {
+    "id": "perk-quickies",
+    "map_id": "rave-in-the-redwoods",
+    "x": 510,
+    "y": 650,
+    "label": "Quickies",
+    "kind": "perk",
+    "task_ids": ["perks"]
+  },
+  {
+    "id": "perk-tuffnnuff",
+    "map_id": "rave-in-the-redwoods",
+    "x": 905,
+    "y": 210,
+    "label": "Tuff 'N Nuff",
+    "kind": "perk",
+    "task_ids": ["perks"]
+  },
+  {
+    "id": "recreation-area",
+    "map_id": "rave-in-the-redwoods",
+    "x": 705,
+    "y": 405,
+    "label": "Recreation Area",
+    "kind": "other",
+    "task_ids": []
+  },
+  {
+    "id": "beach-ritual",
+    "map_id": "rave-in-the-redwoods",
+    "x": 1195,
+    "y": 750,
+    "label": "Beach ritual spot",
+    "kind": "ee",
+    "task_ids": []
+  },
+  {
+    "id": "power-room",
+    "map_id": "rave-in-the-redwoods",
+    "x": 305,
+    "y": 645,
+    "label": "Power Room",
+    "kind": "power",
+    "task_ids": ["power"]
+  },
+  {
+    "id": "turtle-island",
+    "map_id": "rave-in-the-redwoods",
+    "x": 210,
+    "y": 895,
+    "label": "Turtle Island (boss)",
+    "kind": "boss",
+    "task_ids": ["main-ee-step-5-super-slasher-boss"]
+  }
+]

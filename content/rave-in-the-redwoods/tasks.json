@@ -1,0 +1,1413 @@
+[
+  {
+    "id": "power",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Activate Power",
+    "description": "Turn on the map's power by locating and using the power switch in the Mines area. Power is a prerequisite for most other tasks including perks, Pack-a-Punch, and Rave Mode.",
+    "category": "power",
+    "steps": [
+      {
+        "id": "power-step-1",
+        "task_id": "power",
+        "text": "Travel to the Mining area underground and locate the power switch on a wall opposite the stairs.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "power-step-2",
+        "task_id": "power",
+        "text": "Interact with the power switch to activate power for the entire map.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "rave-mode",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Activate Rave Mode",
+    "description": "Enter Rave Mode (also called Delirium Mode) by throwing a sausage pouch into the spawn fireplace. Rave Mode is required for the Main Easter Egg rituals and several charm quests.",
+    "category": "setup",
+    "steps": [
+      {
+        "id": "rave-mode-step-1",
+        "task_id": "rave-mode",
+        "text": "Obtain a sausage from the bucket on Turtle Island near the projector.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-mode-step-2",
+        "task_id": "rave-mode",
+        "text": "Obtain a Rave mode pouch, which drops from killed zombies.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-mode-step-3",
+        "task_id": "rave-mode",
+        "text": "Throw the sausage pouch into the fireplace at spawn to enter Rave Mode.",
+        "cues": "Listen to the fairies to extend Rave duration.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["power"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "pack-a-punch",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Unlock Pack-a-Punch",
+    "description": "Unlock Pack-a-Punch by building a boat from three components, collecting two film reels, traveling to Turtle Island, and projecting the reels inside the house.",
+    "category": "pap",
+    "steps": [
+      {
+        "id": "pack-a-punch-step-1",
+        "task_id": "pack-a-punch",
+        "text": "Collect the Engine boat component from the Mess Hall (lying against a pillar).",
+        "waypoint_ids": []
+      },
+      {
+        "id": "pack-a-punch-step-2",
+        "task_id": "pack-a-punch",
+        "text": "Collect the Paddle boat component from the Recreation Area, right side near Quickies.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "pack-a-punch-step-3",
+        "task_id": "pack-a-punch",
+        "text": "Collect the Propeller boat component from the room above spawn near Tuff 'N Nuff.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "pack-a-punch-step-4",
+        "task_id": "pack-a-punch",
+        "text": "Assemble the boat at the dock on the lake.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "pack-a-punch-step-5",
+        "task_id": "pack-a-punch",
+        "text": "Pick up the first film reel directly outside the boat boarding location on the dock.",
+        "cues": "Don't forget to pick up the Film reel before leaving!",
+        "waypoint_ids": []
+      },
+      {
+        "id": "pack-a-punch-step-6",
+        "task_id": "pack-a-punch",
+        "text": "Travel by boat to Turtle Island.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "pack-a-punch-step-7",
+        "task_id": "pack-a-punch",
+        "text": "Pick up the second film reel outside the house on Turtle Island next to the campfire.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "pack-a-punch-step-8",
+        "task_id": "pack-a-punch",
+        "text": "Place both film reels on the projector inside the house on Turtle Island to unlock Pack-a-Punch access.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["power"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "double-pack-a-punch",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Unlock Double Pack-a-Punch",
+    "description": "Unlock Double Pack-a-Punch by activating an old computer at spawn and installing alien fuses into the Pack-a-Punch machine. Only required if players haven't completed the Zombies in Spaceland main quest.",
+    "category": "pap",
+    "steps": [
+      {
+        "id": "double-pack-a-punch-step-1",
+        "task_id": "double-pack-a-punch",
+        "text": "Complete the Pack-a-Punch unlock by repairing the projector on Turtle Island.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "double-pack-a-punch-step-2",
+        "task_id": "double-pack-a-punch",
+        "text": "Activate the old 90's computer located at the front desk in spawn.",
+        "cues": "You'll hear dial-up sounds (old way to access the internet).",
+        "waypoint_ids": []
+      },
+      {
+        "id": "double-pack-a-punch-step-3",
+        "task_id": "double-pack-a-punch",
+        "text": "Wait two full rounds. Alien fuses will spawn to the right of the computer.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "double-pack-a-punch-step-4",
+        "task_id": "double-pack-a-punch",
+        "text": "Take the alien fuses to Pack-a-Punch and install them into the machine.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["pack-a-punch"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "perks",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Perk Machine Locations",
+    "description": "Locations of all perk machines on Rave in the Redwoods. Requires power to be active.",
+    "category": "perks",
+    "steps": [
+      {
+        "id": "perks-step-up-n-atoms",
+        "task_id": "perks",
+        "text": "Up 'N Atoms is located near the spawn/Bear Lodge area by the bonfire-area door.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "perks-step-tuff-n-nuff",
+        "task_id": "perks",
+        "text": "Tuff 'N Nuff is located in the upstairs room at spawn.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "perks-step-quickies",
+        "task_id": "perks",
+        "text": "Quickies is located in the Recreation Area.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "perks-step-slappy-taffy",
+        "task_id": "perks",
+        "text": "Slappy Taffy is located at the beach.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "perks-step-bang-bangs",
+        "task_id": "perks",
+        "text": "Bang Bangs is accessed via a nearby staircase. Note: Bang Bangs is unrecoverable if lost in Director's Cut.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "perks-step-racin-stripes",
+        "task_id": "perks",
+        "text": "Racin' Stripes is located in the Camper Cabins area.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "perks-step-trail-blazers",
+        "task_id": "perks",
+        "text": "Trail Blazers is located at the docks.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["power"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "the-vlad-crossbow",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Unlock The Vlad (Crossbow Wonder Weapon)",
+    "description": "Unlock the base Vlad crossbow by collecting three symbols during Rave Mode. Throw a sausage at deer heads in three specific locations and shoot them down to collect the symbols.",
+    "category": "wonder-weapon",
+    "steps": [
+      {
+        "id": "the-vlad-crossbow-step-1",
+        "task_id": "the-vlad-crossbow",
+        "text": "Obtain a sausage from the bucket on Turtle Island near the projector.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "the-vlad-crossbow-step-2",
+        "task_id": "the-vlad-crossbow",
+        "text": "Obtain a Rave mode pouch (dropped by killed zombies) and activate Rave Mode.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "the-vlad-crossbow-step-3",
+        "task_id": "the-vlad-crossbow",
+        "text": "While in Rave Mode, throw the sausage at the deer head at Bear Lodge (spawn), right of the crossbow container, then shoot it to collect the symbol.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "the-vlad-crossbow-step-4",
+        "task_id": "the-vlad-crossbow",
+        "text": "While in Rave Mode, throw the sausage at the deer head above the fireplace in Mess Hall, then shoot it to collect the symbol.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "the-vlad-crossbow-step-5",
+        "task_id": "the-vlad-crossbow",
+        "text": "While in Rave Mode, throw the sausage at the deer head in the back side cabin of Camper Cabins, then shoot it to collect the symbol.",
+        "cues": "If you do this fast enough, you can get this done in one Rave mode.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "the-vlad-crossbow-step-6",
+        "task_id": "the-vlad-crossbow",
+        "text": "After all three symbols are collected, retrieve the unlocked Vlad crossbow from its container at Bear Lodge.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["rave-mode", "power"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "upgraded-crossbow-whirlwind",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Upgrade Crossbow: Whirlwind EF-5 (Deer)",
+    "description": "Upgrade The Vlad into the Whirlwind EF-5 by completing the statue ritual with the Deer statue.",
+    "category": "wonder-weapon",
+    "steps": [
+      {
+        "id": "upgraded-crossbow-whirlwind-step-1",
+        "task_id": "upgraded-crossbow-whirlwind",
+        "text": "Find the small Deer statue at one of nine possible spawn locations: picnic table in Camp Wolf; trailer in Recreation Area near Type-2; bottom of climbing wall in Recreation Area; opposite Racin' Stripes in Camper Cabins; next to bench on path between Camper Cabins and Mess Hall; on stairs next to Bang Bangs; on table at docks near Trail Blazers; on Adventure Course Floor; under canoes near Slappy Taffy.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-whirlwind-step-2",
+        "task_id": "upgraded-crossbow-whirlwind",
+        "text": "Place the small statue at the speakers in the Recreation Area, left of Quickies.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-whirlwind-step-3",
+        "task_id": "upgraded-crossbow-whirlwind",
+        "text": "Use a fairly low-powered weapon to damage zombies near the statue until they explode into dust and feed souls to the statue.",
+        "cues": "You'll get the prompt that you can pick them back up.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-whirlwind-step-4",
+        "task_id": "upgraded-crossbow-whirlwind",
+        "text": "Pick up the small Deer statue and place it at the large Deer statue located at the docks near the exit toward Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-whirlwind-step-5",
+        "task_id": "upgraded-crossbow-whirlwind",
+        "text": "Get about 15-20 kills with The Vlad in front of the large Deer statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-whirlwind-step-6",
+        "task_id": "upgraded-crossbow-whirlwind",
+        "text": "Interact with the completed statue to receive the upgraded Whirlwind EF-5 crossbow.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["the-vlad-crossbow"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "upgraded-crossbow-trap-o-matic",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Upgrade Crossbow: Trap-o-Matic (Eagle)",
+    "description": "Upgrade The Vlad into the Trap-o-Matic by completing the statue ritual with the Eagle statue.",
+    "category": "wonder-weapon",
+    "steps": [
+      {
+        "id": "upgraded-crossbow-trap-o-matic-step-1",
+        "task_id": "upgraded-crossbow-trap-o-matic",
+        "text": "Find the small Eagle statue at one of nine possible spawn locations: picnic table in Camp Wolf; trailer in Recreation Area near Type-2; bottom of climbing wall in Recreation Area; opposite Racin' Stripes in Camper Cabins; next to bench on path between Camper Cabins and Mess Hall; on stairs next to Bang Bangs; on table at docks near Trail Blazers; on Adventure Course Floor; under canoes near Slappy Taffy.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-trap-o-matic-step-2",
+        "task_id": "upgraded-crossbow-trap-o-matic",
+        "text": "Place the small statue at the speakers in the Recreation Area, left of Quickies.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-trap-o-matic-step-3",
+        "task_id": "upgraded-crossbow-trap-o-matic",
+        "text": "Use a fairly low-powered weapon to damage zombies near the statue until they explode into dust and feed souls to the statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-trap-o-matic-step-4",
+        "task_id": "upgraded-crossbow-trap-o-matic",
+        "text": "Pick up the small Eagle statue and place it at the large Eagle statue located at the Thunderbird Amphitheater (Bonfire Area).",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-trap-o-matic-step-5",
+        "task_id": "upgraded-crossbow-trap-o-matic",
+        "text": "Get about 15-20 kills with The Vlad in front of the large Eagle statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-trap-o-matic-step-6",
+        "task_id": "upgraded-crossbow-trap-o-matic",
+        "text": "Interact with the completed statue to receive the upgraded Trap-o-Matic crossbow.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["the-vlad-crossbow"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "upgraded-crossbow-acid-rain",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Upgrade Crossbow: Acid Rain (Owl)",
+    "description": "Upgrade The Vlad into the Acid Rain by completing the statue ritual with the Owl statue.",
+    "category": "wonder-weapon",
+    "steps": [
+      {
+        "id": "upgraded-crossbow-acid-rain-step-1",
+        "task_id": "upgraded-crossbow-acid-rain",
+        "text": "Find the small Owl statue at one of nine possible spawn locations: picnic table in Camp Wolf; trailer in Recreation Area near Type-2; bottom of climbing wall in Recreation Area; opposite Racin' Stripes in Camper Cabins; next to bench on path between Camper Cabins and Mess Hall; on stairs next to Bang Bangs; on table at docks near Trail Blazers; on Adventure Course Floor; under canoes near Slappy Taffy.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-acid-rain-step-2",
+        "task_id": "upgraded-crossbow-acid-rain",
+        "text": "Place the small statue at the speakers in the Recreation Area, left of Quickies.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-acid-rain-step-3",
+        "task_id": "upgraded-crossbow-acid-rain",
+        "text": "Use a fairly low-powered weapon to damage zombies near the statue until they explode into dust and feed souls to the statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-acid-rain-step-4",
+        "task_id": "upgraded-crossbow-acid-rain",
+        "text": "Pick up the small Owl statue and place it at the large Owl statue located at Owl Camp near the Marvin Mines entrance.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-acid-rain-step-5",
+        "task_id": "upgraded-crossbow-acid-rain",
+        "text": "Get about 15-20 kills with The Vlad in front of the large Owl statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-acid-rain-step-6",
+        "task_id": "upgraded-crossbow-acid-rain",
+        "text": "Interact with the completed statue to receive the upgraded Acid Rain crossbow.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["the-vlad-crossbow"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "upgraded-crossbow-ben-franklin",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Upgrade Crossbow: Ben Franklin (Wolf)",
+    "description": "Upgrade The Vlad into the Ben Franklin by completing the statue ritual with the Wolf statue.",
+    "category": "wonder-weapon",
+    "steps": [
+      {
+        "id": "upgraded-crossbow-ben-franklin-step-1",
+        "task_id": "upgraded-crossbow-ben-franklin",
+        "text": "Find the small Wolf statue at one of nine possible spawn locations: picnic table in Camp Wolf; trailer in Recreation Area near Type-2; bottom of climbing wall in Recreation Area; opposite Racin' Stripes in Camper Cabins; next to bench on path between Camper Cabins and Mess Hall; on stairs next to Bang Bangs; on table at docks near Trail Blazers; on Adventure Course Floor; under canoes near Slappy Taffy.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-ben-franklin-step-2",
+        "task_id": "upgraded-crossbow-ben-franklin",
+        "text": "Place the small statue at the speakers in the Recreation Area, left of Quickies.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-ben-franklin-step-3",
+        "task_id": "upgraded-crossbow-ben-franklin",
+        "text": "Use a fairly low-powered weapon to damage zombies near the statue until they explode into dust and feed souls to the statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-ben-franklin-step-4",
+        "task_id": "upgraded-crossbow-ben-franklin",
+        "text": "Pick up the small Wolf statue and place it at the large Wolf statue located directly next to the Owl statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-ben-franklin-step-5",
+        "task_id": "upgraded-crossbow-ben-franklin",
+        "text": "Get about 15-20 kills with The Vlad in front of the large Wolf statue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "upgraded-crossbow-ben-franklin-step-6",
+        "task_id": "upgraded-crossbow-ben-franklin",
+        "text": "Interact with the completed statue to receive the upgraded Ben Franklin crossbow.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["the-vlad-crossbow"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "memory-charms",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charms Overview",
+    "description": "There are 10 collectible Memory Charms on the map, each granting a unique passive effect. Each charm requires collecting two items and completing a location-based quest.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "memory-charms-step-1",
+        "task_id": "memory-charms",
+        "text": "Each Memory Charm requires collecting two specific items from the map, then completing a location-based quest to activate it.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "memory-charms-step-2",
+        "task_id": "memory-charms",
+        "text": "Available charms: Binoculars, Shovel, Arrowhead, Ring, Bird Mask, 8 Ball, Fish, Frog, Pacifier, Boots. See individual charm tasks for details.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["charm-binoculars", "charm-shovel", "charm-arrowhead", "charm-ring", "charm-bird-mask", "charm-8-ball", "charm-fish", "charm-frog", "charm-pacifier", "charm-boots"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-binoculars",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Binoculars",
+    "description": "Collect the Binoculars charm to share Blue Bolts effects between players (similar to Blue Bolts perk).",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-binoculars-step-1",
+        "task_id": "charm-binoculars",
+        "text": "Collect the first charm item from the bench outside Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-binoculars-step-2",
+        "task_id": "charm-binoculars",
+        "text": "Collect the second charm item in the Recreation Area near the beer boxes in the Rave area.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-binoculars-step-3",
+        "task_id": "charm-binoculars",
+        "text": "Place the charm on the bench near Bait and Tackle.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-binoculars-step-4",
+        "task_id": "charm-binoculars",
+        "text": "Shoot 5 eyeballs from the hut near the KBS wallbuy location.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-binoculars-step-5",
+        "task_id": "charm-binoculars",
+        "text": "Get 10-15 headshots while in the hut to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-shovel",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Shovel",
+    "description": "Collect the Shovel charm to cause explosions that kill nearby zombies after reviving downed teammates.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-shovel-step-1",
+        "task_id": "charm-shovel",
+        "text": "Collect the first charm item in the Mines near the HVR wallbuy.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-shovel-step-2",
+        "task_id": "charm-shovel",
+        "text": "Collect the second charm item near the target range in the Recreation Area.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-shovel-step-3",
+        "task_id": "charm-shovel",
+        "text": "Place the charm on a gravestone in the swamp area near Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-shovel-step-4",
+        "task_id": "charm-shovel",
+        "text": "Kill the 5 spawned skeletons to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-arrowhead",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Arrowhead",
+    "description": "Collect the Arrowhead charm to gain auto-aim assist toward zombie heads when aiming down sights.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-arrowhead-step-1",
+        "task_id": "charm-arrowhead",
+        "text": "Collect the first charm item on the ground to the left of the Mess Hall sign.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-arrowhead-step-2",
+        "task_id": "charm-arrowhead",
+        "text": "Collect the second charm item after the first spawn door toward the dock, next to a lamp post.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-arrowhead-step-3",
+        "task_id": "charm-arrowhead",
+        "text": "Place the charm on the building next to the firing range in the Recreation Area.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-arrowhead-step-4",
+        "task_id": "charm-arrowhead",
+        "text": "Enter Rave Mode and shoot all targets quickly to activate the charm.",
+        "cues": "Round 10+ involves a slasher chase during this quest.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["rave-mode"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-ring",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Ring",
+    "description": "Collect the Ring charm to regain health when meleeing zombies.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-ring-step-1",
+        "task_id": "charm-ring",
+        "text": "Collect the first charm item on the stairs to Mess Hall from spawn.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-ring-step-2",
+        "task_id": "charm-ring",
+        "text": "Collect the second charm item on the stairs near Bang Bangs.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-ring-step-3",
+        "task_id": "charm-ring",
+        "text": "Place the charm near the TV at the fireplace in spawn.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-ring-step-4",
+        "task_id": "charm-ring",
+        "text": "Interact with the lamp above the fireplace and the lamp on the bench until they shine on the ring to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-bird-mask",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Bird Mask",
+    "description": "Collect the Bird Mask charm to auto-refill ammo when your gun is not in your hands.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-bird-mask-step-1",
+        "task_id": "charm-bird-mask",
+        "text": "Collect the first charm item at the end of the dock approaching Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-bird-mask-step-2",
+        "task_id": "charm-bird-mask",
+        "text": "Collect the second charm item in the dark corner after dropping near the Archery Range.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-bird-mask-step-3",
+        "task_id": "charm-bird-mask",
+        "text": "Place the charm on the blank frame in Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-bird-mask-step-4",
+        "task_id": "charm-bird-mask",
+        "text": "Shoot the hanging keys next to the frame to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-8-ball",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: 8 Ball",
+    "description": "Collect the 8 Ball charm so that sliding into zombies damages them.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-8-ball-step-1",
+        "task_id": "charm-8-ball",
+        "text": "Collect the first charm item on the upper level of the Mines.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-8-ball-step-2",
+        "task_id": "charm-8-ball",
+        "text": "Collect the second charm item opposite the tent where the paddle spawns in the Recreation Area.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-8-ball-step-3",
+        "task_id": "charm-8-ball",
+        "text": "Place the charm on the upstairs pool table in spawn.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-8-ball-step-4",
+        "task_id": "charm-8-ball",
+        "text": "Shoot all the white cue balls on the pool table to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-fish",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Fish",
+    "description": "Collect the Fish charm to gain the Momentum perk from multiplayer.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-fish-step-1",
+        "task_id": "charm-fish",
+        "text": "Collect the first charm item near the bathroom sign in the Camper Cabins under Racin' Stripes.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-fish-step-2",
+        "task_id": "charm-fish",
+        "text": "Collect the second charm item in the sewer tunnel near Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-fish-step-3",
+        "task_id": "charm-fish",
+        "text": "Place the charm at the dock end near the boat.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-fish-step-4",
+        "task_id": "charm-fish",
+        "text": "Throw a grenade at the blue light in the water outside the map to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-frog",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Frog",
+    "description": "Collect the Frog charm to sprint in water.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-frog-step-1",
+        "task_id": "charm-frog",
+        "text": "Collect the first charm item at the Type-2 Trailer next to the Recreation Area.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-frog-step-2",
+        "task_id": "charm-frog",
+        "text": "Collect the second charm item on the chair inside the Bait & Tackle shop.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-frog-step-3",
+        "task_id": "charm-frog",
+        "text": "Place the charm in the swamp near Mess Hall, close to the sewer.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-frog-step-4",
+        "task_id": "charm-frog",
+        "text": "Enter Rave Mode and jump and ground pound the frogs to activate the charm.",
+        "cues": "Round 10+ requires slasher evasion during this quest.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["rave-mode"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-pacifier",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Pacifier",
+    "description": "Collect the Pacifier charm to damage zombies that hit you.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-pacifier-step-1",
+        "task_id": "charm-pacifier",
+        "text": "Collect the first charm item on the rocks at the docks on the shore leading to KBS.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-pacifier-step-2",
+        "task_id": "charm-pacifier",
+        "text": "Collect the second charm item on the shower room floor near Racin' Stripes.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-pacifier-step-3",
+        "task_id": "charm-pacifier",
+        "text": "Place the charm on the Mess Hall countertop.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-pacifier-step-4",
+        "task_id": "charm-pacifier",
+        "text": "Kill zombies until you are free to leave the Mess Hall to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "charm-boots",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Memory Charm: Boots",
+    "description": "Collect the Boots charm so that headshots cause zombie heads to explode.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "charm-boots-step-1",
+        "task_id": "charm-boots",
+        "text": "Collect the first charm item next to the trash cans on the docks near KBS.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-boots-step-2",
+        "task_id": "charm-boots",
+        "text": "Collect the second charm item in the dark corner of the Thunderbird Amphitheater (Bonfire Area).",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-boots-step-3",
+        "task_id": "charm-boots",
+        "text": "Place the charm in the cabin at Camper Cabins.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "charm-boots-step-4",
+        "task_id": "charm-boots",
+        "text": "Follow the footsteps, encountering 3 jumpscares (at the cabin, spawn, and dock) to activate the charm.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "main-ee-step-1-jay-ritual",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Main EE Step 1: Jay Ritual (Shoot Arms)",
+    "description": "First of three rituals required for the Main Easter Egg. Retrieve Jay's picture, place it at the bonfire, and complete the Rave Mode arms-shooting sequence.",
+    "category": "main-ee",
+    "steps": [
+      {
+        "id": "main-ee-step-1-jay-ritual-step-1",
+        "task_id": "main-ee-step-1-jay-ritual",
+        "text": "Locate Jay's picture in the Recreation Area behind the big Rave statue next to the weapon wall buy.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-1-jay-ritual-step-2",
+        "task_id": "main-ee-step-1-jay-ritual",
+        "text": "Talk to Kevin Smith immediately after picking up the picture.",
+        "cues": "MAKE SURE TO TALK TO KEVIN AFTER PICKING UP THE PICTURE!!",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-1-jay-ritual-step-3",
+        "task_id": "main-ee-step-1-jay-ritual",
+        "text": "Travel to the bonfire area outside spawn (Bear Lodge) via the door near Up 'N Atoms and place the picture in front of the fire.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-1-jay-ritual-step-4",
+        "task_id": "main-ee-step-1-jay-ritual",
+        "text": "Enter Rave Mode. Zombies will spawn continuously; shoot their arms off, and shoot them off quickly.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-1-jay-ritual-step-5",
+        "task_id": "main-ee-step-1-jay-ritual",
+        "text": "After arm gibs are collected as souls, exit Rave Mode and quickly defeat the spawned Slasher (timed sequence).",
+        "cues": "Failure will cost you a perk. Bang Bangs is unrecoverable in Director's Cut.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["power", "pack-a-punch", "rave-mode"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "main-ee-step-2-kevin-ritual",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Main EE Step 2: Kevin Ritual (Shoot Feet)",
+    "description": "Second of three rituals required for the Main Easter Egg. Retrieve Kevin's picture, place it at Quickies in the Recreation Area, and complete the Rave Mode feet-shooting sequence.",
+    "category": "main-ee",
+    "steps": [
+      {
+        "id": "main-ee-step-2-kevin-ritual-step-1",
+        "task_id": "main-ee-step-2-kevin-ritual",
+        "text": "Find Kevin's picture in the upstairs spawn room where Tuff 'N Nuff is located, on the floor to the right.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-2-kevin-ritual-step-2",
+        "task_id": "main-ee-step-2-kevin-ritual",
+        "text": "Talk to Kevin Smith immediately after picking up the picture.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-2-kevin-ritual-step-3",
+        "task_id": "main-ee-step-2-kevin-ritual",
+        "text": "Travel to the Recreation Area and place the picture directly in front of the Quickies perk machine.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-2-kevin-ritual-step-4",
+        "task_id": "main-ee-step-2-kevin-ritual",
+        "text": "Enter Rave Mode. Shoot zombies' FEET off, and shoot them off quickly.",
+        "cues": "Using the Balloon Trap or Gas Grenades help a lot here!",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-2-kevin-ritual-step-5",
+        "task_id": "main-ee-step-2-kevin-ritual",
+        "text": "After feet gibs are collected, exit Rave Mode and quickly defeat the spawned Slasher (timed sequence).",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["main-ee-step-1-jay-ritual", "rave-mode"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "main-ee-step-3-skull-ritual",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Main EE Step 3: Skull Ritual (Shoot Heads)",
+    "description": "Third of three rituals required for the Main Easter Egg. Retrieve the skull from the Power room, place it at the beach, and complete the Rave Mode heads-shooting sequence.",
+    "category": "main-ee",
+    "steps": [
+      {
+        "id": "main-ee-step-3-skull-ritual-step-1",
+        "task_id": "main-ee-step-3-skull-ritual",
+        "text": "Retrieve the skull from the Power room floor, left of the Magic Wheel.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-3-skull-ritual-step-2",
+        "task_id": "main-ee-step-3-skull-ritual",
+        "text": "Head to the beach in front of the Slappy Taffy perk machine and place the skull.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-3-skull-ritual-step-3",
+        "task_id": "main-ee-step-3-skull-ritual",
+        "text": "Enter Rave Mode. Shoot zombies' HEADS off, and shoot them off quickly.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-3-skull-ritual-step-4",
+        "task_id": "main-ee-step-3-skull-ritual",
+        "text": "After head gibs are collected, exit Rave Mode and quickly defeat the spawned Slasher (timed sequence).",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["main-ee-step-2-kevin-ritual", "power", "rave-mode"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "main-ee-step-4-power-room-lights",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Main EE Step 4: Activate Power Room Lights",
+    "description": "After all three rituals are complete, all players must hit a light in the Power room simultaneously to trigger the boss fight alarm and portal.",
+    "category": "main-ee",
+    "steps": [
+      {
+        "id": "main-ee-step-4-power-room-lights-step-1",
+        "task_id": "main-ee-step-4-power-room-lights",
+        "text": "Travel to the Power room after completing all three rituals (Jay, Kevin, Skull).",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-4-power-room-lights-step-2",
+        "task_id": "main-ee-step-4-power-room-lights",
+        "text": "All players must hit a light simultaneously. Solo requires 1 light; a 4-player team requires 4 lights.",
+        "cues": "ONCE YOU HIT THE LIGHTS, YOU WILL NO LONGER BE ABLE TO PACK.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-4-power-room-lights-step-3",
+        "task_id": "main-ee-step-4-power-room-lights",
+        "text": "An alarm sounds and a portal opens. All players must board the boat at the dock and travel to Turtle Island.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-4-power-room-lights-step-4",
+        "task_id": "main-ee-step-4-power-room-lights",
+        "text": "Kevin Smith initiates the Super Slasher boss encounter on arrival.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["main-ee-step-3-skull-ritual", "pack-a-punch"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "main-ee-step-5-super-slasher-boss",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Main EE Step 5: Super Slasher Boss Fight",
+    "description": "Final boss fight of the Main Easter Egg. Complete three loop cycles against the Super Slasher on Turtle Island. Each loop has three phases: Raising Skulls, Breaking Symbols, and Firestorm. On the third loop, Firestorm is replaced with a damage phase.",
+    "category": "boss",
+    "steps": [
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-1",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "Phase I - Raising Skulls: Zombies spawn near multiple skulls. Kill zombies near each skull until it lights up a very bright light blue.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-2",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "Raise all skulls together. If a skull is raised for too long without the other skulls being fully raised, it will begin to descend.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-3",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "After all skulls are raised, a blue symbol appears on the island. Lure the Slasher onto the blue symbol, then shoot the purple symbol on his body.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-4",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "Phase II - Breaking Symbols: A purple symbol appears on the Slasher's body. Shoot at it until it breaks; it will spawn another. Keep doing this repeatedly.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-5",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "Phase II ends when the Slasher beats his chest, spawns 2 saw blades, and jumps to the roof.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-6",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "Phase III - Firestorm: Green protection circles appear. Quickly get into one of these circles before the firestorm starts. Skeleton zombies attack during this phase.",
+        "cues": "If you are on the third loop, this phase is skipped.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-7",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "After Phase III, the loop repeats from Phase I with increased difficulty. Three total loops are required.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-8",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "Final Phase (third loop only): Unload all weapons into the Slasher. Recommended weapons are the FHR, the Mauler, or some other fast-firing SMG.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "main-ee-step-5-super-slasher-boss-step-9",
+        "task_id": "main-ee-step-5-super-slasher-boss",
+        "text": "Once enough damage is dealt, the Slasher sinks and drops the soul key, completing the Easter Egg.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["main-ee-step-4-power-room-lights"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "challenge-bear",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Bear Lake Camp Challenge: Bear",
+    "description": "Complete the Bear Camp challenge to earn a Rewind Grenade.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "challenge-bear-step-1",
+        "task_id": "challenge-bear",
+        "text": "Locate the Bear Camp challenge outside spawn toward Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "challenge-bear-step-2",
+        "task_id": "challenge-bear",
+        "text": "Melee kill 15 zombies to complete the challenge and receive a Rewind Grenade.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "challenge-deer",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Bear Lake Camp Challenge: Deer",
+    "description": "Complete the Deer Camp challenge to earn a Transponder.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "challenge-deer-step-1",
+        "task_id": "challenge-deer",
+        "text": "Locate the Deer Camp challenge at Owl Camp between cabins.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "challenge-deer-step-2",
+        "task_id": "challenge-deer",
+        "text": "Get 25 long-distance kills to complete the challenge and receive a Transponder.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "challenge-eagle",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Bear Lake Camp Challenge: Eagle",
+    "description": "Complete the Eagle Camp challenge to earn a Repulsor.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "challenge-eagle-step-1",
+        "task_id": "challenge-eagle",
+        "text": "Locate the Eagle Camp challenge at the docks near the fire barrel.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "challenge-eagle-step-2",
+        "task_id": "challenge-eagle",
+        "text": "Rebuild 45 window boards to complete the challenge and receive a Repulsor.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "challenge-owl",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Bear Lake Camp Challenge: Owl",
+    "description": "Complete the Owl Camp challenge to earn an Armageddon.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "challenge-owl-step-1",
+        "task_id": "challenge-owl",
+        "text": "Locate the Owl Camp challenge outside spawn toward Bait & Tackle.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "challenge-owl-step-2",
+        "task_id": "challenge-owl",
+        "text": "Kill 25 crawlers to complete the challenge and receive an Armageddon.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "challenge-wolf",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Bear Lake Camp Challenge: Wolf",
+    "description": "Complete the Wolf Camp challenge to earn a Black Hole Grenade.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "challenge-wolf-step-1",
+        "task_id": "challenge-wolf",
+        "text": "Locate the Wolf Camp challenge near the Wolf Camp entrance from Mess Hall.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "challenge-wolf-step-2",
+        "task_id": "challenge-wolf",
+        "text": "Get 10 Multikills to complete the challenge and receive a Black Hole Grenade.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "rave-on-achievement",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Rave On Achievement (Music Easter Egg)",
+    "description": "Unlock the Rave On achievement and lobby music track by hitting all 10 glowing spots in the Bear Lodge (spawn building) while in Rave Mode.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "rave-on-achievement-step-1",
+        "task_id": "rave-on-achievement",
+        "text": "Ensure power is on and you have a Rave pouch for Delirium Mode.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-2",
+        "task_id": "rave-on-achievement",
+        "text": "Enter Rave Mode at the fireplace to the left of the Mess Hall door in spawn.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-3",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot on the ceiling directly above the fireplace entry point.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-4",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot upstairs in spawn, directly right before the doorway.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-5",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot under the wooden table left of the pool table.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-6",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot behind the bar, right of the pool table.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-7",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot through the door to the balcony left of the pool table, above the doorway.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-8",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot left of the Adventure Course door on the roof outside the playable area.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-9",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot under the desk where the computer is located.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-10",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot in the room with Tuff 'N Nuff, left side behind boxes.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-11",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot left of the boat piece spawn location, under the wardrobe shelf.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "rave-on-achievement-step-12",
+        "task_id": "rave-on-achievement",
+        "text": "Hit the glowing spot left of the Tuff 'N Nuff machine between the cabinets. XP will appear on screen and the achievement will pop. Lobby music unlocks upon return to menu.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["power", "rave-mode"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "totem-gem-combinations",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Totem Gem Combinations",
+    "description": "Combinations of colored gems (blue, yellow, red) placed on the totem yield different rewards such as traps, turrets, and special items. Gems are inserted in a specific order.",
+    "category": "setup",
+    "steps": [
+      {
+        "id": "totem-gem-combinations-step-1",
+        "task_id": "totem-gem-combinations",
+        "text": "Blue + Blue + Blue grants the Revocator.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-2",
+        "task_id": "totem-gem-combinations",
+        "text": "Blue + Yellow + Yellow grants the Lawn Mower.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-3",
+        "task_id": "totem-gem-combinations",
+        "text": "Yellow + Yellow + Yellow grants the Electric Trap.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-4",
+        "task_id": "totem-gem-combinations",
+        "text": "Yellow + Yellow + Red grants the Sentry Turret. Note: guide also lists this combination for Kindle Pops, which appears to be a guide-internal inconsistency.",
+        "cues": "Guide lists Yellow + Yellow + Red twice with different rewards (Sentry Turret and Kindle Pops); actual in-game result may differ.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-5",
+        "task_id": "totem-gem-combinations",
+        "text": "Yellow + Red + Red grants the Window Trap.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-6",
+        "task_id": "totem-gem-combinations",
+        "text": "Red + Red + Red grants Fireworks.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-7",
+        "task_id": "totem-gem-combinations",
+        "text": "Red + Red + Blue grants the Medusa Device.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-8",
+        "task_id": "totem-gem-combinations",
+        "text": "Red + Blue + Blue grants the Boom Box.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "totem-gem-combinations-step-9",
+        "task_id": "totem-gem-combinations",
+        "text": "Red + Blue + Yellow grants the Balloon Trap.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "tables-turned-slasher-elimination",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Tables Turned: Slasher Elimination",
+    "description": "Post-Easter Egg challenge. Use the Smiley melee weapon during Rave Mode on round 10+ to eliminate the Slasher and earn the Tables Turned achievement.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "tables-turned-slasher-elimination-step-1",
+        "task_id": "tables-turned-slasher-elimination",
+        "text": "Complete the Main Easter Egg first.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "tables-turned-slasher-elimination-step-2",
+        "task_id": "tables-turned-slasher-elimination",
+        "text": "Grab the Smiley for free from the Power room, left of the knife-throwing table.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "tables-turned-slasher-elimination-step-3",
+        "task_id": "tables-turned-slasher-elimination",
+        "text": "Reach round 10 or higher.",
+        "waypoint_ids": []
+      },
+      {
+        "id": "tables-turned-slasher-elimination-step-4",
+        "task_id": "tables-turned-slasher-elimination",
+        "text": "Enter Rave Mode by throwing a pouch at the fireplace.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "tables-turned-slasher-elimination-step-5",
+        "task_id": "tables-turned-slasher-elimination",
+        "text": "Use right mouse button to pull the Smiley up and get the blade spinning, then walk into the Slasher with it.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      },
+      {
+        "id": "tables-turned-slasher-elimination-step-6",
+        "task_id": "tables-turned-slasher-elimination",
+        "text": "Sustain damage until the Slasher disappears. The Tables Turned achievement pops upon completion.",
+        "rave_mode_required": true,
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": ["main-ee-step-5-super-slasher-boss", "rave-mode"],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "ghosts-n-skulls-2",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Ghosts N' Skulls 2 Perkaholic Easter Egg",
+    "description": "A separate Perkaholic Easter Egg tied to the Ghosts N' Skulls 2 arcade game. The guide references a companion guide for this Easter Egg's full steps.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "ghosts-n-skulls-2-step-1",
+        "task_id": "ghosts-n-skulls-2",
+        "text": "This Easter Egg awards Perkaholic and requires completing the Ghosts N' Skulls 2 arcade game. Full steps are not included in this guide; see the referenced companion guide for details.",
+        "cues": "Guide only references this Easter Egg briefly without detailed steps.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  },
+  {
+    "id": "kevin-smith-character-code",
+    "map_id": "rave-in-the-redwoods",
+    "title": "Kevin Smith Character Code",
+    "description": "Enables gameplay using the Kevin Smith character, which unlocks unique dialogue throughout the map upon quest completion.",
+    "category": "side-ee",
+    "steps": [
+      {
+        "id": "kevin-smith-character-code-step-1",
+        "task_id": "kevin-smith-character-code",
+        "text": "Enter a character code to unlock the Kevin Smith playable character. This character has unique dialogue triggered as quests are completed.",
+        "cues": "Guide mentions this feature but does not include the specific code input steps.",
+        "waypoint_ids": []
+      }
+    ],
+    "cross_refs": [],
+    "source_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2589580023"
+  }
+]
